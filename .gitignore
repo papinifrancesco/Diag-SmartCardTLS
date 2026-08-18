@@ -1,0 +1,15 @@
+# Per-user runtime configuration and testimony, not code.
+# It records the operator's own answers and the URL under investigation, the tool
+# rewrites it in place, and on a public repository it would publish an internal
+# hostname. Copy guided-answers.example.json over it to start.
+guided-answers.json
+
+# Diagnostic output. Never commit these: they carry the machine name, the session,
+# certificate distinguished names and a certificates\ folder whose PEM files hold
+# the full identity of their holder.
+Diag-SmartCardTLS_*/
+Diag-SmartCardTLS_*.zip
+*.pem
+report.html
+data.json
+session.log

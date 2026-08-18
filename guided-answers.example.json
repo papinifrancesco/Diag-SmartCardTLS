@@ -1,0 +1,39 @@
+{
+    "_note":  "Copy this file to guided-answers.json and edit it. Delete an entry, or set its answer to null, to be asked again next run. Ids are stable; the question text is repeated for readability only.",
+    "_options":  "options: url (string), checkUrls (array of strings), liveAuthTest (true/false). A value given on the command line always wins over the file. null or absent means \"not configured\".",
+    "options":  {
+                    "url":  null,
+                    "checkUrls":  [],
+                    "liveAuthTest":  null
+                },
+    "answers":  {
+                    "error-message":  {
+                                          "question":  "What is the error message, word for word?",
+                                          "answer":  null
+                                      },
+                    "pin-prompted":  {
+                                         "question":  "Is the card PIN prompted for? (yes / no)",
+                                         "answer":  null
+                                     },
+                    "other-site":  {
+                                       "question":  "Does the card work today on ANOTHER site that requires it? (yes / no / no other site)",
+                                       "answer":  null
+                                   },
+                    "last-worked":  {
+                                        "question":  "When did it last work, and what changed that day?",
+                                        "answer":  null
+                                    },
+                    "hotspot-4g":  {
+                                       "question":  "Does the site work over a 4G hotspot, off the corporate network and off VPN? (yes / no / not tested)",
+                                       "answer":  null
+                                   },
+                    "other-machine":  {
+                                          "question":  "Does the site work from another machine with the same card? (yes / no / not tested)",
+                                          "answer":  null
+                                      },
+                    "notes":  {
+                                  "question":  "Free-form notes",
+                                  "answer":  null
+                              }
+                }
+}
