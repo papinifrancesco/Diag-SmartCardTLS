@@ -616,3 +616,13 @@ Do not reintroduce a label-anchored regex.
 For diagnosis, note that the key provider answers a different and usually more useful
 question. A policy OID says what a certificate *claims to be for*; `KeyKind` says **where the
 key lives** — and when the complaint is "the card is not offered", that is the question.
+
+## Licence
+
+[MIT](LICENSE) — Copyright (c) 2026 Francesco Papini.
+
+The software is provided "as is", without warranty. Note what that means for this
+particular tool: it is read-only on the system and never handles a PIN, but the output it
+produces contains personal data — certificate distinguished names, and PEM exports carrying
+the full identity of their holder, fiscal code and date of birth included on a TS-CNS. Read
+a report before attaching it to a ticket. See *Before sharing the report*.
